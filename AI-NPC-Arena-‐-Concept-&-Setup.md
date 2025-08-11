@@ -19,3 +19,29 @@ The goal is to develop and test AI combat logic, dynamic conversations, and reac
 - **GitHub** – Version control & collaboration.
 
 ## Proposed Folder Structure
+
+AI_NPC_Arena/
+    Docs/
+        concept.md
+    Source/
+        AI/
+            behavior_trees/
+            decision_system/
+        Assets/
+            characters/
+            animations/
+            maps/
+    Scripts/
+        dialogue_system.py
+        ai_logic.py
+    Config/
+        settings.json
+
+## Next Steps
+- [ ] Set up Unreal Engine project with base map.
+- [ ] Integrate AI decision system.
+- [ ] Connect ElevenLabs for voice.
+- [ ] Build first AI enemy test.
+- [ ] Document test results in `/Docs`.
+
+---
